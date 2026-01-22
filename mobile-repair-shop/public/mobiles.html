@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="New and used mobile phones for sale at MobifiXX. Contact us for availability and pricing.">
+    <meta name="keywords" content="mobile phones, new mobiles, used mobiles, phone sales">
+
+    <title>Mobile Sales - MobifiXX | New & Used Phones</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .mobiles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .mobile-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            box-shadow: 0 4px 20px var(--shadow);
+            transition: var(--transition-normal);
+            border: 2px solid transparent;
+            position: relative;
+        }
+
+        .mobile-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 30px var(--shadow-hover);
+            border-color: var(--primary-orange);
+        }
+
+        .mobile-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            padding: 0.375rem 0.875rem;
+            border-radius: var(--border-radius-small);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .mobile-badge.new {
+            background: #28a745;
+            color: var(--white);
+        }
+
+        .mobile-badge.used {
+            background: var(--primary-orange);
+            color: var(--white);
+        }
+
+        .mobile-card h4 {
+            color: var(--secondary-black);
+            font-size: 1.375rem;
+            margin-bottom: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .mobile-card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .mobile-card .price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-orange);
+            margin-bottom: 1.5rem;
+        }
+
+        .filter-section {
+            background: var(--light-gray);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            margin-bottom: 3rem;
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .filter-btn {
+            padding: 0.625rem 1.5rem;
+            border: 2px solid var(--primary-orange);
+            background: var(--white);
+            color: var(--primary-orange);
+            border-radius: var(--border-radius-small);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-fast);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-orange);
+            color: var(--white);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="MobifiXX Logo" class="logo">
+                    <div class="brand">
+                        <div class="brand-name">MobifiXX</div>
+                        <div class="brand-tagline">You Break It We Fixx It</div>
+                    </div>
+                </div>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="mobiles.html" class="active">Mobiles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Mobile Sales</h1>
+                <p class="hero-description">
+                    New and used mobile phones at competitive prices. Contact us for availability.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobiles Section -->
+    <section class="section">
+        <div class="container">
+            <div class="filter-section">
+                <h3 class="text-center mb-3">Filter by Brand</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-brand="all">All Brands</button>
+                    <button class="filter-btn" data-brand="Samsung">Samsung</button>
+                    <button class="filter-btn" data-brand="Redmi">Redmi</button>
+                    <button class="filter-btn" data-brand="Vivo">Vivo</button>
+                    <button class="filter-btn" data-brand="Oppo">Oppo</button>
+                    <button class="filter-btn" data-brand="Realme">Realme</button>
+                    <button class="filter-btn" data-brand="Apple">Apple</button>
+                </div>
+            </div>
+
+            <div class="mobiles-grid" id="mobilesContainer">
+                <!-- Sample Mobile Listings -->
+                <div class="mobile-card" data-brand="Samsung">
+                    <div class="mobile-badge new">New</div>
+                    <h4>Samsung Galaxy A54</h4>
+                    <p>6GB RAM, 128GB Storage, 50MP Camera, 5000mAh Battery</p>
+                    <p class="price">Price on Request</p>
+                    <a href="https://wa.me/919964786858?text=I'm interested in Samsung Galaxy A54" target="_blank"
+                        class="btn btn-primary" style="width: 100%;">
+                        Contact for Availability
+                    </a>
+                </div>
+
+                <div class="mobile-card" data-brand="Redmi">
+                    <div class="mobile-badge new">New</div>
+                    <h4>Redmi Note 13 Pro</h4>
+                    <p>8GB RAM, 128GB Storage, 200MP Camera, 5000mAh Battery</p>
+                    <p class="price">Price on Request</p>
+                    <a href="https://wa.me/919964786858?text=I'm interested in Redmi Note 13 Pro" target="_blank"
+                        class="btn btn-primary" style="width: 100%;">
+                        Contact for Availability
+                    </a>
+                </div>
+
+                <div class="mobile-card" data-brand="Vivo">
+                    <div class="mobile-badge new">New</div>
+                    <h4>Vivo V29</h4>
+                    <p>8GB RAM, 256GB Storage, 50MP Camera, 4600mAh Battery</p>
+                    <p class="price">Price on Request</p>
+                    <a href="https://wa.me/919964786858?text=I'm interested in Vivo V29" target="_blank"
+                        class="btn btn-primary" style="width: 100%;">
+                        Contact for Availability
+                    </a>
+                </div>
+
+                <div class="mobile-card" data-brand="Oppo">
+                    <div class="mobile-badge new">New</div>
+                    <h4>Oppo Reno 11</h4>
+                    <p>8GB RAM, 128GB Storage, 50MP Camera, 5000mAh Battery</p>
+                    <p class="price">Price on Request</p>
+                    <a href="https://wa.me/919964786858?text=I'm interested in Oppo Reno 11" target="_blank"
+                        class="btn btn-primary" style="width: 100%;">
+                        Contact for Availability
+                    </a>
+                </div>
+
+                <div class="mobile-card" data-brand="Realme">
+                    <div class="mobile-badge new">New</div>
+                    <h4>Realme 12 Pro+</h4>
+                    <p>8GB RAM, 256GB Storage, 50MP Camera, 5000mAh Battery</p>
+                    <p class="price">Price on Request</p>
+                    <a href="https://wa.me/919964786858?text=I'm interested in Realme 12 Pro+" target="_blank"
+                        class="btn btn-primary" style="width: 100%;">
+                        Contact for Availability
+                    </a>
+                </div>
+
+                <div class="mobile-card" data-brand="Apple">
+                    <div class="mobile-badge used">Used</div>
+                    <h4>Apple iPhone 12</h4>
+                    <p>128GB Storage, Excellent Condition, 6 Months Warranty</p>
+                    <p class="price">Price on Request</p>
+                    <a href="https://wa.me/919964786858?text=I'm interested in Apple iPhone 12" target="_blank"
+                        class="btn btn-primary" style="width: 100%;">
+                        Contact for Availability
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MobifiXX</h3>
+                    <p>Your trusted mobile repair and accessories shop. Professional service, affordable prices.</p>
+                    <p class="mt-2"><strong>You Break It We Fixx It</strong></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Repair Services</a></li>
+                        <li><a href="accessories.html">Accessories</a></li>
+                        <li><a href="mobiles.html">Mobile Sales</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📞 <a href="tel:+919964786858">+91 99647 86858</a></p>
+                    <p>💬 <a href="https://wa.me/919964786858" target="_blank">WhatsApp Chat</a></p>
+                    <p>📧 info@mobifixx.com</p>
+                    <p>📍 Shop No. 123, Main Market<br>Your City - 123456</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <p>Monday - Saturday<br>10:00 AM - 8:00 PM</p>
+                    <p class="mt-2">Sunday<br>Closed</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MobifiXX. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <div class="mobile-cta-buttons">
+            <a href="tel:+919964786858" class="btn btn-call">
+                📞 Call
+            </a>
+            <a href="https://wa.me/919964786858?text=Hi%2C%20I'm%20interested%20in%20buying%20a%20mobile"
+                target="_blank" class="btn btn-whatsapp">
+                💬 WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script>
+        // Filter functionality
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                // Update active button
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                const brand = this.dataset.brand;
+                const cards = document.querySelectorAll('.mobile-card');
+
+                cards.forEach(card => {
+                    if (brand === 'all' || card.dataset.brand === brand) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About MobifiXX - Your trusted mobile repair shop with certified technicians and years of experience.">
+    <meta name="keywords" content="about mobifixx, mobile repair shop, certified technicians">
+
+    <title>About Us - MobifiXX | Professional Mobile Repair Experts</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-section {
+            margin-bottom: 3rem;
+        }
+
+        .about-section h2 {
+            color: var(--primary-orange);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-section p {
+            font-size: 1.0625rem;
+            line-height: 1.8;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, var(--primary-orange), var(--primary-orange-light));
+            border-radius: var(--border-radius);
+            color: var(--white);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.125rem;
+            font-weight: 600;
+        }
+
+        .values-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .values-list li {
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border-gray);
+            font-size: 1.0625rem;
+        }
+
+        .values-list li:last-child {
+            border-bottom: none;
+        }
+
+        .values-list li::before {
+            content: '✓';
+            color: var(--primary-orange);
+            font-weight: 700;
+            margin-right: 1rem;
+            font-size: 1.25rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="MobifiXX Logo" class="logo">
+                    <div class="brand">
+                        <div class="brand-name">MobifiXX</div>
+                        <div class="brand-tagline">You Break It We Fixx It</div>
+                    </div>
+                </div>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="mobiles.html">Mobiles</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>About MobifiXX</h1>
+                <p class="hero-description">
+                    Your trusted partner for professional mobile repair services
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Content Section -->
+    <section class="section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-section">
+                    <h2>Our Story</h2>
+                    <p>
+                        MobifiXX was founded with a simple mission: to provide fast, reliable, and affordable mobile
+                        repair services to our community. What started as a small repair shop has grown into a trusted
+                        name in mobile device care, serving thousands of satisfied customers.
+                    </p>
+                    <p>
+                        Our tagline, <strong>"You Break It We Fixx It,"</strong> reflects our commitment to solving your
+                        mobile device problems quickly and efficiently. Whether it's a cracked screen, battery issue, or
+                        software problem, we're here to help.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Repairs Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Customer Satisfaction</span>
+                    </div>
+                </div>
+
+                <div class="about-section">
+                    <h2>Our Expertise</h2>
+                    <p>
+                        Our team of certified technicians brings years of experience and expertise to every repair. We
+                        stay updated with the latest mobile technology and repair techniques to ensure your device
+                        receives the best possible care.
+                    </p>
+                    <p>
+                        We specialize in repairs for all major brands including Samsung, Redmi, Vivo, Oppo, Realme, and
+                        Apple. From simple screen replacements to complex motherboard repairs, we handle it all with
+                        precision and care.
+                    </p>
+                </div>
+
+                <div class="about-section">
+                    <h2>Why Customers Trust Us</h2>
+                    <ul class="values-list">
+                        <li><strong>Certified Technicians:</strong> Our team is trained and certified to handle all
+                            types of mobile repairs with expertise.</li>
+                        <li><strong>Genuine Parts:</strong> We use only high-quality, genuine spare parts to ensure
+                            longevity and reliability.</li>
+                        <li><strong>Fast Service:</strong> Most repairs are completed within 30-90 minutes, so you're
+                            never without your device for long.</li>
+                        <li><strong>Transparent Pricing:</strong> No hidden charges. We provide upfront pricing and
+                            honest recommendations.</li>
+                        <li><strong>Warranty:</strong> All our repairs come with a warranty for your peace of mind.</li>
+                        <li><strong>Customer Support:</strong> We're always available to answer your questions and
+                            address your concerns.</li>
+                    </ul>
+                </div>
+
+                <div class="about-section">
+                    <h2>Our Commitment</h2>
+                    <p>
+                        At MobifiXX, customer satisfaction is our top priority. We understand how important your mobile
+                        device is to your daily life, which is why we work diligently to get it back to you as quickly
+                        as possible without compromising on quality.
+                    </p>
+                    <p>
+                        We believe in building long-term relationships with our customers through honest service, fair
+                        pricing, and exceptional quality. When you choose MobifiXX, you're choosing a partner who cares
+                        about your mobile device as much as you do.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ready to Fix Your Device?</h2>
+                <p class="section-subtitle">
+                    Visit us today or contact us for a free consultation
+                </p>
+            </div>
+
+            <div class="hero-cta">
+                <a href="tel:+919964786858" class="btn btn-primary btn-call">
+                    📞 Call Now
+                </a>
+                <a href="https://wa.me/919964786858?text=Hi%2C%20I%20need%20help%20with%20mobile%20repair"
+                    target="_blank" class="btn btn-whatsapp">
+                    💬 WhatsApp Us
+                </a>
+                <a href="services.html" class="btn btn-secondary">
+                    🔧 View Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MobifiXX</h3>
+                    <p>Your trusted mobile repair and accessories shop. Professional service, affordable prices.</p>
+                    <p class="mt-2"><strong>You Break It We Fixx It</strong></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Repair Services</a></li>
+                        <li><a href="accessories.html">Accessories</a></li>
+                        <li><a href="mobiles.html">Mobile Sales</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📞 <a href="tel:+919964786858">+91 99647 86858</a></p>
+                    <p>💬 <a href="https://wa.me/919964786858" target="_blank">WhatsApp Chat</a></p>
+                    <p>📧 info@mobifixx.com</p>
+                    <p>📍 Shop No. 123, Main Market<br>Your City - 123456</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <p>Monday - Saturday<br>10:00 AM - 8:00 PM</p>
+                    <p class="mt-2">Sunday<br>Closed</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MobifiXX. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <div class="mobile-cta-buttons">
+            <a href="tel:+919964786858" class="btn btn-call">
+                📞 Call
+            </a>
+            <a href="https://wa.me/919964786858?text=Hi%2C%20I%20need%20help%20with%20mobile%20repair" target="_blank"
+                class="btn btn-whatsapp">
+                💬 WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

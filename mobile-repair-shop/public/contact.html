@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact MobifiXX for mobile repair services. Call, WhatsApp, or visit us. We're here to help!">
+    <meta name="keywords" content="contact mobifixx, mobile repair contact, phone repair shop location">
+
+    <title>Contact Us - MobifiXX | Get in Touch</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 20px var(--shadow);
+            text-align: center;
+            transition: var(--transition-normal);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px var(--shadow-hover);
+        }
+
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary-orange);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin: 0 auto 1.5rem;
+            color: var(--white);
+        }
+
+        .contact-card h3 {
+            color: var(--secondary-black);
+            margin-bottom: 1rem;
+        }
+
+        .contact-card p {
+            color: var(--text-gray);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-card a {
+            color: var(--primary-orange);
+            font-weight: 600;
+            font-size: 1.125rem;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 4px 20px var(--shadow);
+            margin-top: 2rem;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .contact-form-container {
+            max-width: 700px;
+            margin: 3rem auto 0;
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--border-radius-large);
+            box-shadow: 0 4px 20px var(--shadow);
+        }
+
+        .business-hours-table {
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .business-hours-table td {
+            padding: 0.75rem;
+            border-bottom: 1px solid var(--border-gray);
+        }
+
+        .business-hours-table td:first-child {
+            font-weight: 600;
+            color: var(--secondary-black);
+        }
+
+        .business-hours-table td:last-child {
+            text-align: right;
+            color: var(--text-gray);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="MobifiXX Logo" class="logo">
+                    <div class="brand">
+                        <div class="brand-name">MobifiXX</div>
+                        <div class="brand-tagline">You Break It We Fixx It</div>
+                    </div>
+                </div>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="mobiles.html">Mobiles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p class="hero-description">
+                    Get in touch with us for any queries or repair services
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Call Us</h3>
+                    <p>Speak directly with our team</p>
+                    <a href="tel:+919964786858">+91 99647 86858</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>WhatsApp</h3>
+                    <p>Chat with us instantly</p>
+                    <a href="https://wa.me/919964786858" target="_blank">Start Chat</a>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>Send us your queries</p>
+                    <a href="mailto:info@mobifixx.com">info@mobifixx.com</a>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Visit Us</h3>
+                    <p>Shop No. 123, Main Market<br>Your City - 123456</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">🕒</div>
+                    <h3>Business Hours</h3>
+                    <table class="business-hours-table">
+                        <tr>
+                            <td>Monday - Saturday</td>
+                            <td>10:00 AM - 8:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td>Closed</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Google Maps -->
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1841!2d-73.9875!3d40.7484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzU0LjIiTiA3M8KwNTknMTUuMCJX!5e0!3m2!1sen!2sus!4v1234567890"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <h3 class="text-center mb-3">Send Us a Message</h3>
+
+                <form id="contactForm">
+                    <div id="contactFormSuccess" class="form-success">
+                        ✅ Your message has been sent successfully! We'll get back to you soon.
+                    </div>
+                    <div id="contactFormError" class="form-error">
+                        ❌ Something went wrong. Please try again or contact us directly.
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactName" class="form-label">Your Name *</label>
+                        <input type="text" id="contactName" name="name" class="form-input" placeholder="Enter your name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail" class="form-label">Email Address *</label>
+                        <input type="email" id="contactEmail" name="email" class="form-input"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactPhone" class="form-label">Phone Number *</label>
+                        <input type="tel" id="contactPhone" name="phone" class="form-input"
+                            placeholder="Enter your phone number" required pattern="[0-9]{10}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage" class="form-label">Message *</label>
+                        <textarea id="contactMessage" name="message" class="form-textarea"
+                            placeholder="How can we help you?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MobifiXX</h3>
+                    <p>Your trusted mobile repair and accessories shop. Professional service, affordable prices.</p>
+                    <p class="mt-2"><strong>You Break It We Fixx It</strong></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Repair Services</a></li>
+                        <li><a href="accessories.html">Accessories</a></li>
+                        <li><a href="mobiles.html">Mobile Sales</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📞 <a href="tel:+919964786858">+91 99647 86858</a></p>
+                    <p>💬 <a href="https://wa.me/919964786858" target="_blank">WhatsApp Chat</a></p>
+                    <p>📧 info@mobifixx.com</p>
+                    <p>📍 Shop No. 123, Main Market<br>Your City - 123456</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <p>Monday - Saturday<br>10:00 AM - 8:00 PM</p>
+                    <p class="mt-2">Sunday<br>Closed</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MobifiXX. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <div class="mobile-cta-buttons">
+            <a href="tel:+919964786858" class="btn btn-call">
+                📞 Call
+            </a>
+            <a href="https://wa.me/919964786858?text=Hi%2C%20I%20have%20a%20question" target="_blank"
+                class="btn btn-whatsapp">
+                💬 WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

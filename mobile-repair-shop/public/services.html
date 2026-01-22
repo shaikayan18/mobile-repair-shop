@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional mobile repair services at MobifiXX. Screen replacement, battery replacement, charging port repair, and more. Book your repair online.">
+    <meta name="keywords"
+        content="mobile repair services, screen replacement, battery replacement, charging port repair, speaker repair">
+
+    <title>Repair Services - MobifiXX | Professional Mobile Repair</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .service-detail {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px var(--shadow);
+            border-left: 4px solid var(--primary-orange);
+        }
+
+        .service-detail h3 {
+            color: var(--primary-orange);
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 1.5rem 0;
+            padding: 1.5rem;
+            background: var(--light-gray);
+            border-radius: var(--border-radius-small);
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .meta-label {
+            font-size: 0.875rem;
+            color: var(--text-gray);
+            margin-bottom: 0.25rem;
+        }
+
+        .meta-value {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: var(--secondary-black);
+        }
+
+        .price-tag {
+            color: var(--primary-orange);
+        }
+
+        .booking-form-section {
+            background: linear-gradient(135deg, var(--primary-orange) 0%, var(--primary-orange-dark) 100%);
+            padding: 4rem 0;
+            margin-top: 3rem;
+        }
+
+        .booking-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--border-radius-large);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .form-success,
+        .form-error {
+            padding: 1rem;
+            border-radius: var(--border-radius-small);
+            margin-bottom: 1.5rem;
+            display: none;
+        }
+
+        .form-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .form-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        @media (max-width: 768px) {
+            .service-meta {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .booking-form {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="MobifiXX Logo" class="logo">
+                    <div class="brand">
+                        <div class="brand-name">MobifiXX</div>
+                        <div class="brand-tagline">You Break It We Fixx It</div>
+                    </div>
+                </div>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="mobiles.html">Mobiles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Repair Services</h1>
+                <p class="hero-description">
+                    Professional mobile repair services for all major brands. Fast, reliable, and affordable.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Details Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Screen Replacement -->
+            <div class="service-detail" id="screen-replacement">
+                <h3>📱 Screen Replacement</h3>
+                <p>Get your cracked or damaged screen replaced with genuine quality parts. Our expert technicians ensure
+                    perfect installation and calibration for optimal touch response and display quality.</p>
+
+                <div class="service-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Starting Price</span>
+                        <span class="meta-value price-tag">₹999</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Repair Time</span>
+                        <span class="meta-value">30-60 minutes</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Brands Supported</span>
+                        <span class="meta-value">Samsung, Redmi, Vivo, Oppo, Realme, Apple</span>
+                    </div>
+                </div>
+
+                <a href="#booking-form" class="btn btn-primary">Book This Service</a>
+                <a href="https://wa.me/919964786858?text=I%20need%20screen%20replacement%20service" target="_blank"
+                    class="btn btn-secondary ml-2">WhatsApp Enquiry</a>
+            </div>
+
+            <!-- Battery Replacement -->
+            <div class="service-detail" id="battery-replacement">
+                <h3>🔋 Battery Replacement</h3>
+                <p>Is your phone's battery draining quickly? Replace your old or damaged battery with a high-quality
+                    replacement and restore your phone's battery life to like-new condition.</p>
+
+                <div class="service-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Starting Price</span>
+                        <span class="meta-value price-tag">₹499</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Repair Time</span>
+                        <span class="meta-value">20-30 minutes</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Brands Supported</span>
+                        <span class="meta-value">Samsung, Redmi, Vivo, Oppo, Realme, Apple</span>
+                    </div>
+                </div>
+
+                <a href="#booking-form" class="btn btn-primary">Book This Service</a>
+                <a href="https://wa.me/919964786858?text=I%20need%20battery%20replacement%20service" target="_blank"
+                    class="btn btn-secondary ml-2">WhatsApp Enquiry</a>
+            </div>
+
+            <!-- Charging Port Repair -->
+            <div class="service-detail" id="charging-port">
+                <h3>🔌 Charging Port Repair</h3>
+                <p>Having trouble charging your phone? We fix all charging port issues including loose connections,
+                    damaged ports, and charging failures with professional repair or replacement.</p>
+
+                <div class="service-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Starting Price</span>
+                        <span class="meta-value price-tag">₹399</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Repair Time</span>
+                        <span class="meta-value">30-45 minutes</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Brands Supported</span>
+                        <span class="meta-value">Samsung, Redmi, Vivo, Oppo, Realme, Apple</span>
+                    </div>
+                </div>
+
+                <a href="#booking-form" class="btn btn-primary">Book This Service</a>
+                <a href="https://wa.me/919964786858?text=I%20need%20charging%20port%20repair" target="_blank"
+                    class="btn btn-secondary ml-2">WhatsApp Enquiry</a>
+            </div>
+
+            <!-- Speaker/Mic Issues -->
+            <div class="service-detail" id="speaker-mic">
+                <h3>🔊 Speaker/Mic Issues</h3>
+                <p>Resolve all audio-related problems including speaker malfunction, microphone issues, earpiece
+                    problems, and sound quality degradation with our expert repair service.</p>
+
+                <div class="service-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Starting Price</span>
+                        <span class="meta-value price-tag">₹599</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Repair Time</span>
+                        <span class="meta-value">30-60 minutes</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Brands Supported</span>
+                        <span class="meta-value">Samsung, Redmi, Vivo, Oppo, Realme, Apple</span>
+                    </div>
+                </div>
+
+                <a href="#booking-form" class="btn btn-primary">Book This Service</a>
+                <a href="https://wa.me/919964786858?text=I%20need%20speaker/mic%20repair" target="_blank"
+                    class="btn btn-secondary ml-2">WhatsApp Enquiry</a>
+            </div>
+
+            <!-- Software Issues -->
+            <div class="service-detail" id="software">
+                <h3>⚙️ Software Issues</h3>
+                <p>Fix all software-related problems including virus removal, OS updates, app crashes, slow performance,
+                    and system optimization to make your phone run like new.</p>
+
+                <div class="service-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Starting Price</span>
+                        <span class="meta-value price-tag">₹299</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Repair Time</span>
+                        <span class="meta-value">45-90 minutes</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Brands Supported</span>
+                        <span class="meta-value">Samsung, Redmi, Vivo, Oppo, Realme, Apple</span>
+                    </div>
+                </div>
+
+                <a href="#booking-form" class="btn btn-primary">Book This Service</a>
+                <a href="https://wa.me/919964786858?text=I%20need%20software%20repair%20service" target="_blank"
+                    class="btn btn-secondary ml-2">WhatsApp Enquiry</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="booking-form-section" id="booking-form">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: var(--white);">Book Your Repair</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">
+                    Fill out the form below and we'll get back to you shortly
+                </p>
+            </div>
+
+            <form class="booking-form" id="repairBookingForm">
+                <div id="formSuccess" class="form-success">
+                    ✅ Your repair request has been submitted successfully! We'll contact you shortly.
+                </div>
+                <div id="formError" class="form-error">
+                    ❌ Something went wrong. Please try again or contact us directly.
+                </div>
+
+                <div class="form-group">
+                    <label for="customerName" class="form-label">Your Name *</label>
+                    <input type="text" id="customerName" name="customerName" class="form-input"
+                        placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobileNumber" class="form-label">Mobile Number *</label>
+                    <input type="tel" id="mobileNumber" name="mobileNumber" class="form-input"
+                        placeholder="Enter your mobile number" required pattern="[0-9]{10}">
+                </div>
+
+                <div class="form-group">
+                    <label for="phoneBrand" class="form-label">Phone Brand *</label>
+                    <select id="phoneBrand" name="phoneBrand" class="form-select" required>
+                        <option value="">Select brand</option>
+                        <option value="Samsung">Samsung</option>
+                        <option value="Redmi">Redmi</option>
+                        <option value="Vivo">Vivo</option>
+                        <option value="Oppo">Oppo</option>
+                        <option value="Realme">Realme</option>
+                        <option value="Apple">Apple</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="phoneModel" class="form-label">Phone Model *</label>
+                    <input type="text" id="phoneModel" name="phoneModel" class="form-input"
+                        placeholder="e.g., Galaxy S21, iPhone 12" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="issueDescription" class="form-label">Issue Description *</label>
+                    <textarea id="issueDescription" name="issueDescription" class="form-textarea"
+                        placeholder="Describe the problem with your phone" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    Submit Repair Request
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MobifiXX</h3>
+                    <p>Your trusted mobile repair and accessories shop. Professional service, affordable prices.</p>
+                    <p class="mt-2"><strong>You Break It We Fixx It</strong></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Repair Services</a></li>
+                        <li><a href="accessories.html">Accessories</a></li>
+                        <li><a href="mobiles.html">Mobile Sales</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📞 <a href="tel:+919964786858">+91 99647 86858</a></p>
+                    <p>💬 <a href="https://wa.me/919964786858" target="_blank">WhatsApp Chat</a></p>
+                    <p>📧 info@mobifixx.com</p>
+                    <p>📍 Shop No. 123, Main Market<br>Your City - 123456</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <p>Monday - Saturday<br>10:00 AM - 8:00 PM</p>
+                    <p class="mt-2">Sunday<br>Closed</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MobifiXX. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <div class="mobile-cta-buttons">
+            <a href="tel:+919964786858" class="btn btn-call">
+                📞 Call
+            </a>
+            <a href="https://wa.me/919964786858?text=Hi%2C%20I%20need%20help%20with%20mobile%20repair" target="_blank"
+                class="btn btn-whatsapp">
+                💬 WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

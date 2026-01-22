@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mobile accessories at MobifiXX - Back covers, tempered glass, chargers, earphones, and more. Quality accessories at affordable prices.">
+    <meta name="keywords" content="mobile accessories, back covers, tempered glass, chargers, earphones, phone cases">
+
+    <title>Mobile Accessories - MobifiXX | Quality Phone Accessories</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .accessories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .accessory-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: 0 4px 20px var(--shadow);
+            transition: var(--transition-normal);
+            border: 2px solid transparent;
+        }
+
+        .accessory-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 30px var(--shadow-hover);
+            border-color: var(--primary-orange);
+        }
+
+        .accessory-image {
+            width: 100%;
+            height: 200px;
+            background: var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .accessory-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .accessory-card h4 {
+            padding: 1rem 1.5rem 0.5rem;
+            color: var(--secondary-black);
+            font-size: 1.125rem;
+        }
+
+        .accessory-card p {
+            padding: 0 1.5rem;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .accessory-card .price {
+            padding: 0.5rem 1.5rem;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-orange);
+        }
+
+        .accessory-actions {
+            padding: 1rem 1.5rem 1.5rem;
+        }
+
+        .btn-sm {
+            padding: 0.625rem 1.25rem;
+            font-size: 0.9rem;
+            width: 100%;
+        }
+
+        .accessory-category {
+            margin-bottom: 4rem;
+        }
+
+        .accessory-category>h3 {
+            font-size: 2rem;
+            color: var(--secondary-black);
+            margin-bottom: 2rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 3px solid var(--primary-orange);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo-container">
+                    <img src="images/logo.png" alt="MobifiXX Logo" class="logo">
+                    <div class="brand">
+                        <div class="brand-name">MobifiXX</div>
+                        <div class="brand-tagline">You Break It We Fixx It</div>
+                    </div>
+                </div>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="accessories.html" class="active">Accessories</a></li>
+                    <li><a href="mobiles.html">Mobiles</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Mobile Accessories</h1>
+                <p class="hero-description">
+                    Quality accessories for your mobile devices at affordable prices
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accessories Section -->
+    <section class="section">
+        <div class="container" id="accessoriesContainer">
+            <!-- Back Covers -->
+            <div class="accessory-category">
+                <h3>📱 Mobile Back Covers</h3>
+                <div class="accessories-grid">
+                    <div class="accessory-card">
+                        <div class="accessory-image">📱</div>
+                        <h4>Premium Silicon Back Cover</h4>
+                        <p>Soft silicon back cover with shock absorption</p>
+                        <p class="price">₹199</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Premium Silicon Back Cover"
+                                target="_blank" class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="accessory-card">
+                        <div class="accessory-image">📱</div>
+                        <h4>Designer Hard Case</h4>
+                        <p>Stylish designer hard case with premium finish</p>
+                        <p class="price">₹299</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Designer Hard Case"
+                                target="_blank" class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Pouches -->
+            <div class="accessory-category">
+                <h3>👜 Premium Pouches</h3>
+                <div class="accessories-grid">
+                    <div class="accessory-card">
+                        <div class="accessory-image">👜</div>
+                        <h4>Leather Flip Cover</h4>
+                        <p>Premium leather flip cover with card slots</p>
+                        <p class="price">₹499</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Leather Flip Cover"
+                                target="_blank" class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="accessory-card">
+                        <div class="accessory-image">👜</div>
+                        <h4>Wallet Case</h4>
+                        <p>Multi-functional wallet case with stand</p>
+                        <p class="price">₹399</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Wallet Case" target="_blank"
+                                class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tempered Glass -->
+            <div class="accessory-category">
+                <h3>🛡️ Tempered Glass</h3>
+                <div class="accessories-grid">
+                    <div class="accessory-card">
+                        <div class="accessory-image">🛡️</div>
+                        <h4>9H Tempered Glass</h4>
+                        <p>Premium 9H hardness tempered glass screen protector</p>
+                        <p class="price">₹149</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in 9H Tempered Glass"
+                                target="_blank" class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="accessory-card">
+                        <div class="accessory-image">🛡️</div>
+                        <h4>Privacy Tempered Glass</h4>
+                        <p>Anti-spy privacy screen protector</p>
+                        <p class="price">₹249</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Privacy Tempered Glass"
+                                target="_blank" class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chargers & Cables -->
+            <div class="accessory-category">
+                <h3>🔌 Chargers, Cables & Earphones</h3>
+                <div class="accessories-grid">
+                    <div class="accessory-card">
+                        <div class="accessory-image">🔌</div>
+                        <h4>Fast Charger 18W</h4>
+                        <p>Quick charge 3.0 fast charger</p>
+                        <p class="price">₹399</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Fast Charger 18W" target="_blank"
+                                class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="accessory-card">
+                        <div class="accessory-image">🔌</div>
+                        <h4>Type-C Cable</h4>
+                        <p>Durable braided Type-C charging cable</p>
+                        <p class="price">₹149</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Type-C Cable" target="_blank"
+                                class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="accessory-card">
+                        <div class="accessory-image">🎧</div>
+                        <h4>Wired Earphones</h4>
+                        <p>High-quality wired earphones with mic</p>
+                        <p class="price">₹299</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Wired Earphones" target="_blank"
+                                class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="accessory-card">
+                        <div class="accessory-image">🎧</div>
+                        <h4>Bluetooth Earbuds</h4>
+                        <p>True wireless Bluetooth earbuds</p>
+                        <p class="price">₹999</p>
+                        <div class="accessory-actions">
+                            <a href="https://wa.me/919964786858?text=I'm interested in Bluetooth Earbuds"
+                                target="_blank" class="btn btn-primary btn-sm">
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MobifiXX</h3>
+                    <p>Your trusted mobile repair and accessories shop. Professional service, affordable prices.</p>
+                    <p class="mt-2"><strong>You Break It We Fixx It</strong></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Repair Services</a></li>
+                        <li><a href="accessories.html">Accessories</a></li>
+                        <li><a href="mobiles.html">Mobile Sales</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>📞 <a href="tel:+919964786858">+91 99647 86858</a></p>
+                    <p>💬 <a href="https://wa.me/919964786858" target="_blank">WhatsApp Chat</a></p>
+                    <p>📧 info@mobifixx.com</p>
+                    <p>📍 Shop No. 123, Main Market<br>Your City - 123456</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <p>Monday - Saturday<br>10:00 AM - 8:00 PM</p>
+                    <p class="mt-2">Sunday<br>Closed</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MobifiXX. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <div class="mobile-cta-buttons">
+            <a href="tel:+919964786858" class="btn btn-call">
+                📞 Call
+            </a>
+            <a href="https://wa.me/919964786858?text=Hi%2C%20I'm%20interested%20in%20mobile%20accessories"
+                target="_blank" class="btn btn-whatsapp">
+                💬 WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
